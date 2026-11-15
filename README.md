@@ -110,7 +110,7 @@ The system is designed to run **entirely offline** — no evidence, control data
 
 | Layer | Responsibility |
 |---|---|
-| **Ingestion layer** | Parses PDF/DOCX/Excel, chunks text, extracts metadata, stores raw documents by category |
+| **Ingestion layer** | Parses PDF/DOCX/Excel, chunks text, extracts metadata, stores raw documents by category. |
 | **Retrieval layer** | Embeds chunks, indexes them in FAISS, performs semantic top-k search per control |
 | **Reasoning layer** | Builds a grounded prompt from retrieved evidence, runs it through the fine-tuned Llama model |
 | **Persistence layer** | Stores controls, audits, and reports as JSON documents on local disk |
