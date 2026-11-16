@@ -477,7 +477,7 @@ Interactive API documentation is available via FastAPI's built-in Swagger UI at 
 - Python 3.10.x
 - Node.js (LTS) + npm
 - Git
-- (Optional, for GPU fine-tuning only) CUDA-capable GPU / Google Colab — not required to *run* the system, only to retrain the LoRA adapter
+- (Optional, for GPU fine-tuning only) CUDA-capable GPU / Google Colab — not required to *run* the system, only to retrain the LoRA adapter.
 
 **Backend setup**
 ```bash
