@@ -587,7 +587,7 @@ Build Docker image(s)
 Push/deploy image
 ```
 
-Local commands (`docker build`, `docker compose build`, `docker compose up`) are separate from and unaffected by whatever GitHub Actions workflow is configured — CI/CD automates what you'd otherwise run manually, it doesn't replace local development.
+Local commands (`docker build`, `docker compose build`, `docker compose up`) are separate from and unaffected by whatever GitHub Actions workflow is configured — CI/CD automates what you'd otherwise run manually, it doesn't replace local development
 
 
 ## 20. User Roles & Permissions
